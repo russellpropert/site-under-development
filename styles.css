@@ -38,7 +38,6 @@ body {
   min-width: var(--widthAndHeight);
   min-height: var(--widthAndHeight);
   border-radius: 50%;
-  background-color: white;
   z-index: inherit;
   @media (prefers-reduced-motion: no-preference) {
     animation-name: spinning-background;
