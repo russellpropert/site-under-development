@@ -39,11 +39,13 @@ body {
   min-height: var(--widthAndHeight);
   border-radius: 50%;
   background-color: white;
-  animation-name: spinning-background;
-  animation-timing-function: linear;
-  animation-duration: 60s;
-  animation-iteration-count: infinite;
   z-index: inherit;
+  @media (prefers-reduced-motion: no-preference) {
+    animation-name: spinning-background;
+    animation-timing-function: linear;
+    animation-duration: 60s;
+    animation-iteration-count: infinite;
+  }
 }
 
 @keyframes spinning-background {
@@ -85,5 +87,7 @@ main {
 }
 
 .home-link:hover {
-  scale: 1.05;
+  @media (prefers-reduced-motion: no-preference) {
+    scale: 1.05;
+  }
 }
