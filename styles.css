@@ -68,7 +68,5 @@ main {
   text-align: center;
   margin: 2rem;
   padding: 2rem;
-  border: solid blue 1px;
-  border-radius: 1rem;
   z-index: inherit;
 }
