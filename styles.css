@@ -31,7 +31,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 0;
+  z-index: -1;
 }
 
 #spinning-background {
@@ -39,7 +39,6 @@ body {
   min-width: var(--width-and-height);
   min-height: var(--width-and-height);
   border-radius: 50%;
-  z-index: inherit;
   rotate: var(--background-rotation);
   @media (prefers-reduced-motion: no-preference) {
     animation-name: spinning-background;
@@ -67,12 +66,10 @@ main {
   padding-inline: 1.25rem;
   width: 100vw;
   height: 100dvh;
-  z-index: 1;
 }
 
 .title {
   text-align: center;
-  z-index: inherit;
 }
 
 .home-link {
@@ -84,7 +81,6 @@ main {
   box-shadow: inset 0 0 .35rem rgb(165, 165, 165);
   background-color: white;
   color: black;
-  z-index: inherit;
   scale: 1;
   transition: scale 200ms ease-out;
 }
