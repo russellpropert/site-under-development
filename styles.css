@@ -8,7 +8,8 @@
   font-family: Arial, Helvetica, sans-serif;
   color: white;
   font-size: 16px;
-  --widthAndHeight: max(142vw, 142dvh);
+  --width-and-height: max(142vw, 142dvh);
+  --background-rotation: 155deg;
 }
 
 @media (max-width: 350px) {
@@ -35,10 +36,11 @@ body {
 
 #spinning-background {
   background: linear-gradient(blue 0%, black 40% 60%, purple 100%);
-  min-width: var(--widthAndHeight);
-  min-height: var(--widthAndHeight);
+  min-width: var(--width-and-height);
+  min-height: var(--width-and-height);
   border-radius: 50%;
   z-index: inherit;
+  rotate: var(--background-rotation);
   @media (prefers-reduced-motion: no-preference) {
     animation-name: spinning-background;
     animation-timing-function: linear;
@@ -49,10 +51,10 @@ body {
 
 @keyframes spinning-background {
   0% {
-    rotate: 0deg;
+    rotate: var(--background-rotation);
   }
   100% {
-    rotate: 360deg;
+    rotate: calc(1turn + var(--background-rotation));
   }
 }
 
