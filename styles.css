@@ -85,9 +85,11 @@ main {
   background-color: white;
   color: black;
   z-index: inherit;
+  scale: 1;
+  transition: scale 200ms ease-out;
 }
 
-.home-link:hover {
+.home-link:is(:hover, :focus-visible) {
   @media (prefers-reduced-motion: no-preference) {
     scale: 1.05;
   }
